@@ -1,0 +1,8 @@
+{
+  "name": "FlexFlow - Custom Workout Routine Planner & Animated Guide",
+  "description": "Personalized weekly workout routine creator with animated GIF movement guides, custom sets, reps, and smart rest timer guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
